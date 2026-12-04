@@ -28,3 +28,7 @@
 | ۳ | تحلیل امکان‌سنجی | `specification/03-feasibility.md` | تکمیل شده |
 | ۴ | منشور پروژه | `specification/04-project-charter.md` | تکمیل شده |
 
+۵ | نمودار مورد کاربرد (Use Case Diagram) | `specification/05-use-case-diagram.md` | تکمیل‌شده
+۶ | سناریوهای مورد کاربرد (Use Case Scenarios) | `specification/06-use-case-scenarios.md` | تکمیل‌شده
+
+
